@@ -43,8 +43,9 @@ current authoritative geographic data.
 
 ## Evaluation context
 
-The associated experiments reported the following reference values on the
-project OSM-SCB protocol:
+The associated paper reports the following reference values on the 13-task,
+1,704-question named OSM-SCB evaluation in
+`data/benchmark/osm_scb/paper_named.jsonl`:
 
 - Qwen3-4B: 31.34 percent average accuracy
 - GeoAnchor: 66.20 percent average accuracy

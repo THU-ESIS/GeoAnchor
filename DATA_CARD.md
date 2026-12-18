@@ -70,14 +70,18 @@ attribute fields. `candidate_context/` contains 4,455 training pairs and
 
 The OSM-SCB files are in `data/benchmark/osm_scb/`.
 
-- `named.jsonl` retains place names in the questions.
-- `anonymous.jsonl` replaces the place names with entity labels.
-- `id_named.jsonl` and `id_anonymous.jsonl` contain the ID subset.
-- `ood_named.jsonl` and `ood_anonymous.jsonl` contain the OOD subset.
+| File | Protocol | Questions | JSONL records | Subtasks |
+| --- | --- | ---: | ---: | ---: |
+| `paper_named.jsonl` | Named paper evaluation | 1,704 | 6,816 | 13 |
+| `paper_anonymous.jsonl` | Name-anonymized paper analysis | 1,729 | 6,916 | 13 |
+| `named.jsonl` | Earlier named release | 1,012 | 4,048 | 12 |
+| `anonymous.jsonl` | Earlier name-anonymized release | 1,012 | 4,048 | 12 |
 
-The included named and anonymous tracks each contain 4,048 records. They
-represent 1,012 logical questions with four option orders and 12 subtasks.
-The ID and OOD files are subsets of the named and anonymous tracks.
+Each logical question appears in four answer-option orders. These are repeated
+presentations of the same question, not additional logical questions. The
+name-anonymized paper analysis includes 25 additional R.area questions. The
+`id_*` and `ood_*` files are subsets of the earlier release, retained for
+compatibility. Use `paper_named.jsonl` for the paper's primary evaluation.
 
 ## Toponym evaluation
 

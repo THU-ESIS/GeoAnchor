@@ -111,7 +111,7 @@ python scripts/evaluate_osm_scb.py \
   --base-model "$HOME/models/Qwen3-4B-Instruct-2507" \
   --checkpoint-dir models/geoanchor_qwen3_4b \
   --entity-table models/geoanchor_qwen3_4b/entity_embeddings.pt \
-  --data data/benchmark/osm_scb/named.jsonl \
+  --data data/benchmark/osm_scb/paper_named.jsonl \
   --name-map data/source/osm_rdf/name_index.json \
   --max-records 16
 ```
@@ -199,9 +199,16 @@ file descriptions are given in
 
 ### OSM-SCB
 
-`data/benchmark/osm_scb/` contains named and anonymized spatial question
-tracks, together with ID and OOD subsets. The released files represent 1,012
-logical questions, four option orders per question, and 12 subtasks.
+`data/benchmark/osm_scb/` contains the 13-task paper protocol and the earlier
+benchmark release. The paper's named evaluation has 1,704 logical questions
+across 13 subtasks. Each question is provided in four answer-option orders
+(`paper_named.jsonl`, 6,816 records). The aligned name-anonymized file contains
+1,729 questions (`paper_anonymous.jsonl`, 6,916 records), including 25
+additional R.area questions used in that analysis. The older `named.jsonl` and
+`anonymous.jsonl` files are retained for compatibility and contain 1,012
+questions across 12 subtasks. Their ID and OOD files are subsets of this
+earlier release. Use the `paper_*.jsonl` files to reproduce the paper's main
+evaluation protocol.
 
 ### Toponym application study
 
